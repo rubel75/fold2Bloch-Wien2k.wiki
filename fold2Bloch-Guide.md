@@ -1,5 +1,5 @@
                             Program Fold2Bloch (unfolds spectrum function)
-                                   Anton Bokhanchuk, Oleg Rubel
+                                   Anton Bokhanchuk, Oleg Rubel, Elias Assmann
                                    Thunder Bay Regional Research Institute
                                    ON, Canada	 
 
