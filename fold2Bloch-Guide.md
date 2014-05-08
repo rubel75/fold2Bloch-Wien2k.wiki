@@ -1,24 +1,39 @@
-Program Fold2Bloch (unfolds spectrum function)
+                               Program Fold2Bloch (unfolds spectrum function)
  
-Oleg Rubel, Anton Bokhanchuk
-Thunder Bay Regional Research Institute
-ON, Canada	 
+                                  Anton Bokhanchuk, Oleg Rubel
+                                  Thunder Bay Regional Research Institute
+                                  ON, Canada	 
 
 This program generates new K values and their weight of an unfolded spectrum function (postscript file case.unfolded) based on the user’s input of number and direction of folds as one of the execution arguments (x:y:z). For the calculations program uses coefficients and their vectors, K values, and eigenvalues found in case.vector file. In addition, it compares the number of K values executed in case.vector file with number of K values found in case.klist. Fold2Bloch also uses case.struct file to read the information about the element structure, which in turn, is used only for case.vector reading purposes only, and it does not affect any of the calculations. (The program was based on vec2ascii.f90, from which only the file reading methods were used.)
-Compiling Instructions
+
+**Compiling Instructions**
+
+
 Go to the directory where fold2Bloch.f90 is located. Then type the following:
+
 **`ifort -warn all -free fold2Bloch.f90 -o fold2Bloch`**
-Execution
+
+**Execution**
+
 The program unfolder is executed by invoking the following command from the directory of the case file:
+
 	**`./fold2Bloch [-r/-c] case.vector[_1] x:y:z`**
+
 Where:
+
  **“./”** represents the program’s directory
+
 **[-r]** is an option indicating real calculation
+
 **[-c]** is an option indicating complex calculation (default)
-.vector[_1] can also be written as .vector_up/_down and so on
+
+**.vector[_1]** can also be written as .vector_up/_down and so on
          depending on the case
+
 **x:y:z** are integer values( >0) that represent a multiplicity in the corresponding direction used when constructing the super-cell; separated by “**:**”
+
 Ex.
+
 	**`/home/fold2Bloch/fold2Bloch –r 6-atoms.vector 1:2:3`**
 
 Output Sample
