@@ -16,11 +16,11 @@ Go to the directory where fold2Bloch.f90 is located. Then type the following:
 
 The program unfolder is executed by invoking the following command from the directory of the case file:
 
-	**`./fold2Bloch [-r/-c] case.vector[_1] x:y:z`**
+**`./fold2Bloch [-r/-c] case.vector[_1] x:y:z`**
 
 Where:
 
- **“./”** represents the program’s directory
+**“./”** represents the program’s directory
 
 **[-r]** is an option indicating real calculation
 
@@ -33,7 +33,7 @@ Where:
 
 Ex.
 
-	**`/home/fold2Bloch/fold2Bloch –r 6-atoms.vector 1:2:3`**
+**`/home/fold2Bloch/fold2Bloch –r 6-atoms.vector 1:2:3`**
 
 # **Output Sample**
 
