@@ -9,6 +9,7 @@
 3) Extract the contents of **fold2Bloch.tgz** into newly created directory:
 
 `$ tar zxvf backups.tgz -C ~/fold2Bloch`
+
 4) Compile the program:
 
 `$ ifort -warn all - traceback -free util.F fold2Bloch.f90 -o fold2Bloch`
