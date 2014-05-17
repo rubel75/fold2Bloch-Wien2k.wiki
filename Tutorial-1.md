@@ -20,7 +20,7 @@
 
 `$ ls -R | egrep "6-atom2D.vector$|6-atom2D.klist$|6-atom2D.struct$"`
 
-Now that we have all the files we can run **fold2Bloch**:
+6 )Now that we have all the files we can run **fold2Bloch**:
 
 `$ ~/fold2Bloch/fold2Bloch -c 6-atom2D.vector 1:2:3`
 
@@ -32,3 +32,4 @@ You do not need to indicate `-c` (complex calculation) because it is default, ho
 After running fold2Bloch, you should see the following:
 ![After fold2Bloch has finished](https://github.com/rubel75/fold2Bloch/raw/master/Images/fold2Bloch%20results.bmp)
 
+Notice how it says "**6-atom2D.klist matches the vector files**", indicating that **.klist** and **.vector** files have the same number of k-points.
