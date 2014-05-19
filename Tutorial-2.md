@@ -1,4 +1,4 @@
-**1)Download 4-atom.struct and 4-atom.klist files from /Tutorial 2 directory.
+**1)*** Download 4-atom.struct and 4-atom.klist files from /Tutorial 2 directory.
 
 **X)** Create a 4-atom Hydrogen case called 4-atom. ?
 
