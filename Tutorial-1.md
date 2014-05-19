@@ -1,18 +1,4 @@
-**If fold2Bloch had already been compiled, skip to step 5.**
 
-**1)** Download **fold2Block.tgz** package.
-
-**2)** Create a directory called **/fold2Bloch**
-
-`$ mkdir fold2Bloch`
-
-**3)** Extract the contents of **fold2Bloch.tgz** into newly created directory:
-
-`$ tar zxvf backups.tgz -C ~/fold2Bloch`
-
-**4)** Compile the program:
-
-`$ ifort -warn all - traceback -free util.F fold2Bloch.f90 -o fold2Bloch`
 
 **X)** Create a 6-atom Hydrogen case called 6-atom2D. ?
 
