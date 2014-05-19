@@ -6,7 +6,7 @@
 
 **3)** Put the 3 downloaded files into newly created directory:
 
-`$ mv fold2Bloch.f90 util.F fetcharg.h ~/fold2Bloch
+`$ mv fold2Bloch.f90 util.F fetcharg.h ~/fold2Bloch`
 
 **4)** Compile the program:
 
