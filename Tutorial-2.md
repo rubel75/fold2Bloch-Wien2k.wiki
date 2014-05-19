@@ -11,6 +11,7 @@
 **6)** Now that we have all the files we can run **fold2Bloch**:
 
 `$ ~/fold2Bloch/fold2Bloch -c 4-atom.vector 1:1:4`
+
                       OR
 `$ ~/fold2Bloch/fold2Bloch 4-atom.vector 1:1:4`
 
