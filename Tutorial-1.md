@@ -1,4 +1,5 @@
 **1)Download 6-atom2D.struct and 6-atom2D.klist files from /Tutorial 1 directory.
+
 **X)** Create a 6-atom Hydrogen case called 6-atom2D. ?
 
 **5)** Once all the spectrum files have been created, change to that directory and make sure that there are **6-atom2D.list**, **6-atom2D.struct**, and 6-atom2D.vector files in the directory. (Note: if the **6-atom2D.klist** has been tampered with or is missing, **fold2Bloch** will still run and perform all the calculations, but it will advise you if it's missing or the number of K-points is inconsistent with the **6-atom2D.vector**)
