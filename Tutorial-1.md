@@ -34,3 +34,5 @@ After running **fold2Bloch**, you should see the following:
 
 
 Notice how it says "**6-atom2D.klist matches the vector files**", indicating that **.klist** and **.vector** files have the same number of k-points.
+
+**7)** Compare the data from 6-atom2D.unfolded that was just created with the one in Tutorial 1.
