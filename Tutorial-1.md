@@ -28,7 +28,7 @@ After running **fold2Bloch**, you should see the following:
       `\ processing file`
       `\/\/\/ UNFOLDING FINISHED SUCCESSFULLY \/\/\/`
       `Number of K points processed:        288`
-      `Data was written to: 4-atom.unfolded`
+      `Data was written to: 6-atom2D.unfolded`
       `Data format: KX, KY, KZ, Eigenvalue(Ry), Weight`
       `6-atom2D.klist matches the vector file.`
 
