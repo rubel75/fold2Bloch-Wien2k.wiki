@@ -21,7 +21,6 @@
 `$ cd ~/6-atom2D/`
 
 `$ ls -R | egrep "6-atom2D.vector$|6-atom2D.klist$|6-atom2D.struct$"`
-![](https://github.com/rubel75/fold2Bloch/raw/master/Images/File%20Search.bmp)
 
 **6)** Now that we have all the files we can run **fold2Bloch**:
 
