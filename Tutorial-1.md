@@ -33,6 +33,20 @@
 You do not need to indicate `-c` (complex calculation) because it is default, however, you do need to indicate `-r` if the calculation is REAL.
 
 After running **fold2Bloch**, you should see the following:
-![After fold2Bloch has finished](https://github.com/rubel75/fold2Bloch/raw/master/Images/fold2Bloch%20results.bmp)
+
+                `***********************`
+                `** Fold2Bloch V 1.04 **`
+                `** Build May 6, 2014 **`
+                `***********************`
+      `Complex calculation assumed (default)`
+      `FILE TO PROCESS: 6-atom2D.vector`
+      `/\/\/\ UNFOLDING VECTOR FILE /\/\/\`
+      `\ processing file`
+      `\/\/\/ UNFOLDING FINISHED SUCCESSFULLY \/\/\/`
+      `Number of K points processed:        288`
+      `Data was written to: 4-atom.unfolded`
+      `Data format: KX, KY, KZ, Eigenvalue(Ry), Weight`
+      `6-atom2D.klist matches the vector file.`
+
 
 Notice how it says "**6-atom2D.klist matches the vector files**", indicating that **.klist** and **.vector** files have the same number of k-points.
