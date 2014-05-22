@@ -14,6 +14,10 @@
 
 `$ x lapw1 -band`
 
+This adjusts the .vector file to only include K-points that interest us the most and can be seen on the following image:
+
+![](https://github.com/rubel75/fold2Bloch/raw/master/Tutorial%201/Images/f2b.PNG)
+
 **6)** Once all the spectrum files have been created, make sure that 6-atom2D.vector exists:
 
 `$ ls | grep *.vector`
