@@ -6,11 +6,15 @@
 
 `$ init_lapw -b -numk 100` or -h for help
 
-**X)** Create a 6-atom Hydrogen case called 6-atom2D. ?
+**4)** Run the calculations:
+
+`$ run_lapw`
+
+**5)** 
 
 **5)** Once all the spectrum files have been created, change to that directory and make sure that there are **6-atom2D.list**, **6-atom2D.struct**, and 6-atom2D.vector files in the directory. (Note: if the **6-atom2D.klist** has been tampered with or is missing, **fold2Bloch** will still run and perform all the calculations, but it will advise you if it's missing or the number of K-points is inconsistent with the **6-atom2D.vector**)
 
-`$ cd ~/6-atom2D/`
+`$ cd ~/6-atom2D`
 
 `$ ls -R | egrep "6-atom2D.vector$|6-atom2D.klist$|6-atom2D.struct$"`
 
