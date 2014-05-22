@@ -16,7 +16,7 @@
 
 **6)** Once all the spectrum files have been created, make sure that 6-atom2D.vector exists:
 
-`$ ls | grep *.vector$`
+`$ ls | grep *.vector`
 
 **7)** Create a new directory within /6-atom2D called f2b:
 
