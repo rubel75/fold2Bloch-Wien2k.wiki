@@ -29,7 +29,7 @@
 
 **9)** Rename 6-atom2D.klist_band to 6.atom2D.klist:
 
-`$ rn 6-atom2D.klist_band 6-atom2D.klist` 
+`$ mv 6-atom2D.klist_band 6-atom2D.klist` 
 
 (Note: if the **6-atom2D.klist** has been tampered with or is missing, **fold2Bloch** will still run and perform all the calculations, but it will advise you if it's missing or the number of K-points is inconsistent with the **6-atom2D.vector**)
 
