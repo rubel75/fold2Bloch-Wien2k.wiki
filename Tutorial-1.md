@@ -1,4 +1,10 @@
-**1)Download 6-atom2D.struct and 6-atom2D.klist files from /Tutorial 1 directory.
+**1)** Create a working directory called /6-atom2D
+
+**2)** Download 6-atom2D.struct file from /Tutorial 1 into your working directory directory.
+
+**3)** Run initialization:
+
+`$ init_lapw -b -numk 100` or -h for help
 
 **X)** Create a 6-atom Hydrogen case called 6-atom2D. ?
 
