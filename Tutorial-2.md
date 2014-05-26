@@ -104,7 +104,6 @@ After running **fold2Bloch**, you should see the following:
 >       Processing K-Point:-0.364-0.364 0.000
 >       Processing K-Point:-0.409-0.409 0.000
 >       Processing K-Point:-0.455-0.455 0.000
-
 >       \/\/\/ UNFOLDING FINISHED SUCCESSFULLY \/\/\/
 >       Number of K points processed:          39
 >       Data was written to: Ga8As7Bi1.unfolded
@@ -118,17 +117,18 @@ Notice how it says "**Ga8As7Bi1.klist matches the vector files**", indicating th
 
 (The complete Ga8As7Bi1.unfolded can be found here: https://github.com/rubel75/fold2Bloch/blob/master/Utils/Tutorials/Tutorial%202/Ga8As7Bi1.unfolded)
 
->      [stud2@feynman f2b]$ head 6-atom2D.unfolded
->      0.000000   0.454545   0.000000  -0.874353   0.000000
->      0.000000   0.454545   0.333333  -0.874353   0.000000
->      0.000000   0.454545  -0.333333  -0.874353   0.000000
->      0.000000  -0.045455   0.000000  -0.874353   1.000000
->      0.000000  -0.045455   0.333333  -0.874353   0.000000
->      0.000000  -0.045455  -0.333333  -0.874353   0.000000
->      0.000000   0.454545   0.000000  -0.424257   0.000000
->      0.000000   0.454545   0.333333  -0.424257   0.000000
->      0.000000   0.454545  -0.333333  -0.424257   0.000000
->      0.000000  -0.045455   0.000000  -0.424257   0.000000
+>     [stud2@feynman f2b]$ head Ga8As7Bi1.unfolded
+>      0.250000   0.000000   0.000000  -2.202982   0.092030
+>      0.250000   0.000000   0.500000  -2.202982   0.142424
+>      0.250000   0.500000   0.000000  -2.202982   0.142421
+>      0.250000   0.500000   0.500000  -2.202982   0.123125
+>     -0.250000   0.000000   0.000000  -2.202982   0.092030
+>     -0.250000   0.000000   0.500000  -2.202982   0.142424
+>     -0.250000   0.500000   0.000000  -2.202982   0.142421
+>     -0.250000   0.500000   0.500000  -2.202982   0.123125
+>      0.250000   0.000000   0.000000  -2.202885   0.086495
+>      0.250000   0.000000   0.500000  -2.202885   0.126260
+
 
 
 You can plot the data in Ga8As7Bi1.unfolded using the ubs.m script (https://github.com/rubel75/fold2Bloch/blob/master/Utils/ubs.m) and you should have a parabola just like the one below:
