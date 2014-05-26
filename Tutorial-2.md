@@ -39,7 +39,7 @@ This adjusts the .vector file to only include K-points that interest us the most
 
 **8)** Copy Ga8As7Bi1.vector, .struct and .klist_band files to the f2b directory and then go there:
 
-`$ cp 6-atom2D.vector Ga8As7Bi1.struct Ga8As7Bi1.klist_band f2b`
+`$ cp Ga8As7Bi1.vector Ga8As7Bi1.struct Ga8As7Bi1.klist_band f2b`
 
 `$ cd f2b`
 
@@ -63,31 +63,54 @@ After running **fold2Bloch**, you should see the following:
 >                 ** Build May 20, 2014 **
 >                 ***********************
 >       Complex calculation indicated
->       FILE TO PROCESS: 6-atom2D.vector                                          
+>       FILE TO PROCESS: Ga8As7Bi1.vector
 >       /\/\/\ UNFOLDING VECTOR FILE /\/\/\
->       Processing K-Point: 0.000 0.909 0.000
->       Processing K-Point: 0.000 0.818 0.000
->       Processing K-Point: 0.000 0.727 0.000
->       Processing K-Point: 0.000 0.636 0.000
->       Processing K-Point: 0.000 0.545 0.000
->       Processing K-Point: 0.000 0.455 0.000
->       Processing K-Point: 0.000 0.364 0.000
->       Processing K-Point: 0.000 0.273 0.000
->       Processing K-Point: 0.000 0.182 0.000
->       Processing K-Point: 0.000 0.091 0.000
+>       Processing K-Point: 0.500 0.000 0.000
+>       Processing K-Point: 0.444 0.000 0.000
+>       Processing K-Point: 0.389 0.000 0.000
+>       Processing K-Point: 0.333 0.000 0.000
+>       Processing K-Point: 0.278 0.000 0.000
+>       Processing K-Point: 0.222 0.000 0.000
+>       Processing K-Point: 0.167 0.000 0.000
+>       Processing K-Point: 0.111 0.000 0.000
+>       Processing K-Point: 0.056 0.000 0.000
 >       Processing K-Point: 0.000 0.000 0.000
->       Processing K-Point: 0.000 0.000 0.867
->       Processing K-Point: 0.000 0.000 0.733
->       Processing K-Point: 0.000 0.000 0.600
->       Processing K-Point: 0.000 0.000 0.467
->       Processing K-Point: 0.000 0.000 0.333
->       Processing K-Point: 0.000 0.000 0.200
->       Processing K-Point: 0.000 0.000 0.067
+>       Processing K-Point:-0.056 0.000 0.000
+>       Processing K-Point:-0.111 0.000 0.000
+>       Processing K-Point:-0.167 0.000 0.000
+>       Processing K-Point:-0.222 0.000 0.000
+>       Processing K-Point:-0.278 0.000 0.000
+>       Processing K-Point:-0.333 0.000 0.000
+>       Processing K-Point:-0.389 0.000 0.000
+>       Processing K-Point:-0.444 0.000 0.000
+>       Processing K-Point: 0.500 0.500 0.000
+>       Processing K-Point: 0.455 0.455 0.000
+>       Processing K-Point: 0.409 0.409 0.000
+>       Processing K-Point: 0.364 0.364 0.000
+>       Processing K-Point: 0.318 0.318 0.000
+>       Processing K-Point: 0.273 0.273 0.000
+>       Processing K-Point: 0.227 0.227 0.000
+>       Processing K-Point: 0.182 0.182 0.000
+>       Processing K-Point: 0.136 0.136 0.000
+>       Processing K-Point: 0.091 0.091 0.000
+>       Processing K-Point: 0.045 0.045 0.000
+>       Processing K-Point:-0.045-0.045 0.000
+>       Processing K-Point:-0.091-0.091 0.000
+>       Processing K-Point:-0.136-0.136 0.000
+>       Processing K-Point:-0.182-0.182 0.000
+>       Processing K-Point:-0.227-0.227 0.000
+>       Processing K-Point:-0.273-0.273 0.000
+>       Processing K-Point:-0.318-0.318 0.000
+>       Processing K-Point:-0.364-0.364 0.000
+>       Processing K-Point:-0.409-0.409 0.000
+>       Processing K-Point:-0.455-0.455 0.000
+
 >       \/\/\/ UNFOLDING FINISHED SUCCESSFULLY \/\/\/
->       Number of K points processed:          18
->       Data was written to: 6-atom2D.unfolded
+>       Number of K points processed:          39
+>       Data was written to: Ga8As7Bi1.unfolded
 >       Data format: KX, KY, KZ, Eigenvalue(Ry), Weight
->       6-atom2D.klist matches the vector file.
+>       Ga8As7Bi1.klist matches the vector file.
+
 
 Notice how it says "**Ga8As7Bi1.klist matches the vector files**", indicating that **.klist** and **.vector** files have the same number of k-points.
 
