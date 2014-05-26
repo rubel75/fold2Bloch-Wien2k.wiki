@@ -16,7 +16,7 @@
 
 This adjusts the .vector file to only include K-points that interest us the most and can be seen on the following image:
 
-![](https://github.com/rubel75/fold2Bloch/raw/master/Tutorial%201/Images/f2b.PNG)
+![](https://github.com/rubel75/fold2Bloch/raw/master/Utils/Tutorials/Tutorial%201/Images/f2b.PNG)
 
 **6)** Once all the spectrum files have been created, make sure that 6-atom2D.vector exists:
 
@@ -86,7 +86,7 @@ Notice how it says "**6-atom2D.klist matches the vector files**", indicating tha
 
 **11)** Compare the data from **6-atom2D.unfolded** that was just created with the following:
 
-(The complete 6-atom2D.unfolded can be found here: https://github.com/rubel75/fold2Bloch/blob/master/Tutorial%201/6-atom2D.unfolded)
+(The complete 6-atom2D.unfolded can be found here: https://github.com/rubel75/fold2Bloch/blob/master/Utils/Tutorials/Tutorial%201/6-atom2D.unfolded)
 
 >      [stud2@feynman f2b]$ head 6-atom2D.unfolded
 >      0.000000   0.454545   0.000000  -0.874353   0.000000
@@ -103,4 +103,4 @@ Notice how it says "**6-atom2D.klist matches the vector files**", indicating tha
 
 You can plot the data in 6-atom2D.unfolded using the ubs.m script (https://github.com/rubel75/fold2Bloch/blob/master/ubs.m) and you should have a parabola just like the one below:
 
-![](https://github.com/rubel75/fold2Bloch/raw/master/Tutorial%201/Images/Graph.PNG)
+![](https://github.com/rubel75/fold2Bloch/raw/master/Utils/Tutorials/Tutorial%201/Images/Graph.PNG)
