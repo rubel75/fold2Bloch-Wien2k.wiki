@@ -22,6 +22,10 @@ This adjusts the .vector file to only include K-points that interest us the most
 
 `$ ls | grep *.vector`
 
+     [stud2@feynman f2b]$ ls | grep *.vector
+     6-atom2D.vector
+
+
 **7)** Create a new directory within /6-atom2D called f2b:
 
 `$ mkdir f2b`
