@@ -1,6 +1,6 @@
 **1)** Create a working directory called /6-atom2D
 
-**2)** Download 6-atom2D.struct and 6-atom2D.klist_band files from /Tutorial 1 into your working directory directory.
+**2)** Download 6-atom2D.struct and 6-atom2D.klist_band files from /Tutorial 1 into your working directory.
 
 **3)** Run initialization:
 
