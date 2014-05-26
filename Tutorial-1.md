@@ -6,7 +6,9 @@
 
 **3)** Run initialization:
 
-`$ init_lapw -b -numk 100` or -h for help
+`$ init_lapw -b -numk 100`
+
+ or -h for help
 
 **4)** Run the calculations:
 
