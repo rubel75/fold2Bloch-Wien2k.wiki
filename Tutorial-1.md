@@ -81,6 +81,6 @@ Notice how it says "**6-atom2D.klist matches the vector files**", indicating tha
 
 **11)** Compare the data from **6-atom2D.unfolded** that was just created with the one in Tutorial 1.
 
-You can plot the data in 6-atom2D.unfolded using the ubs.m script (Matlab script on main page) and you should have a parabola just like the one below:
+You can plot the data in 6-atom2D.unfolded using the ubs.m script (https://github.com/rubel75/fold2Bloch/blob/master/ubs.m) and you should have a parabola just like the one below:
 
 ![](https://github.com/rubel75/fold2Bloch/raw/master/Tutorial%201/Images/Graph.PNG)
