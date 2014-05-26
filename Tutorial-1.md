@@ -84,7 +84,22 @@ After running **fold2Bloch**, you should see the following:
 
 Notice how it says "**6-atom2D.klist matches the vector files**", indicating that **.klist** and **.vector** files have the same number of k-points.
 
-**11)** Compare the data from **6-atom2D.unfolded** that was just created with the one in Tutorial 1.
+**11)** Compare the data from **6-atom2D.unfolded** that was just created with the following:
+
+(The complete 6-atom2D.unfolded can be found here:
+
+> [stud2@feynman f2b]$ head 6-atom2D.unfolded
+>    0.000000   0.454545   0.000000  -0.874353   0.000000
+>    0.000000   0.454545   0.333333  -0.874353   0.000000
+>    0.000000   0.454545  -0.333333  -0.874353   0.000000
+>    0.000000  -0.045455   0.000000  -0.874353   1.000000
+>    0.000000  -0.045455   0.333333  -0.874353   0.000000
+>    0.000000  -0.045455  -0.333333  -0.874353   0.000000
+>    0.000000   0.454545   0.000000  -0.424257   0.000000
+>    0.000000   0.454545   0.333333  -0.424257   0.000000
+>    0.000000   0.454545  -0.333333  -0.424257   0.000000
+>    0.000000  -0.045455   0.000000  -0.424257   0.000000
+
 
 You can plot the data in 6-atom2D.unfolded using the ubs.m script (https://github.com/rubel75/fold2Bloch/blob/master/ubs.m) and you should have a parabola just like the one below:
 
