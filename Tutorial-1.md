@@ -10,7 +10,7 @@
 
 `$ run_lapw`
 
-**5)** Adjust .vector according to .klist_band
+**5)** Adjust 6-atom2D.vector according to 6-atom2D.klist_band
 
 `$ x lapw1 -band`
 
@@ -29,6 +29,7 @@ This adjusts the .vector file to only include K-points that interest us the most
 **8)** Copy 6-atom2D.vector, .struct and .klist_band files to the f2b directory and then go there:
 
 `$ cp 6-atom2D.vector 6-atom2D.struct 6-atom2D.klist_band f2b`
+
 `$ cd f2b`
 
 **9)** Rename 6-atom2D.klist_band to 6.atom2D.klist:
