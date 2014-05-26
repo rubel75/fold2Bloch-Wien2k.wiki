@@ -1,5 +1,5 @@
 # Tutorial 2
-### This tutorial should take roughly 10min to complete (Steps 1-10). The time was based on 4 thread processing.
+### This tutorial should take roughly 60min to complete (Steps 1-10). The time was based on 4 thread processing.
 
 **1)** Create a working directory called /Ga8As7Bi1
 
