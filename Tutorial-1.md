@@ -101,6 +101,6 @@ Notice how it says "**6-atom2D.klist matches the vector files**", indicating tha
 >      0.000000  -0.045455   0.000000  -0.424257   0.000000
 
 
-You can plot the data in 6-atom2D.unfolded using the ubs.m script (https://github.com/rubel75/fold2Bloch/blob/master/ubs.m) and you should have a parabola just like the one below:
+You can plot the data in 6-atom2D.unfolded using the ubs.m script (https://github.com/rubel75/fold2Bloch/blob/master/Utils/ubs.m) and you should have a parabola just like the one below:
 
 ![](https://github.com/rubel75/fold2Bloch/raw/master/Utils/Tutorials/Tutorial%201/Images/Graph.PNG)
