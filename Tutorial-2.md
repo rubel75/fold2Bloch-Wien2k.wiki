@@ -23,7 +23,7 @@
 
 This adjusts the .vector file to only include K-points that interest us the most and can be seen on the following image:
 
-![](https://github.com/rubel75/fold2Bloch/raw/master/Utils/Tutorials/Tutorial%201/Images/f2b.PNG)
+![](https:coming soon)
 
 **6)** Once all the spectrum files have been created, make sure that 6-atom2D.vector exists:
 
@@ -131,6 +131,6 @@ Notice how it says "**Ga8As7Bi1.klist matches the vector files**", indicating th
 
 
 
-You can plot the data in Ga8As7Bi1.unfolded using the ubs.m script (https://github.com/rubel75/fold2Bloch/blob/master/Utils/ubs.m) and you should have a parabola just like the one below:
+You can plot the data in Ga8As7Bi1.unfolded using the ubs.m script (https://github.com/rubel75/fold2Bloch/blob/master/Utils/ubs.m) and you should have a graph just like the one below:
 
-![](https://github.com/rubel75/fold2Bloch/raw/master/Utils/Tutorials/Tutorial%201/Images/Graph.PNG)
+![](https: coming soon)
