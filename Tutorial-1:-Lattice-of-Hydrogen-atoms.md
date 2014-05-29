@@ -20,13 +20,13 @@ This tutorial should take roughly 10min to complete (steps 1-10). The time was b
 
  `x lapw1 -band`
 
-This adjusts the .vector file to only include K-points that interest us the most and can be seen on the following image:
+ Please make shire that the `SCRATCH` variable points to your work directory. The list of k-points spans the path shown on the figure below.
 
-![](https://github.com/rubel75/fold2Bloch/raw/master/Utils/Tutorials/Tutorial%201/Images/f2b.PNG)
+ ![](https://github.com/rubel75/fold2Bloch/raw/master/Utils/Tutorials/Tutorial%201/Images/f2b.PNG)
 
-**6)** Once all the spectrum files have been created, make sure that 6-atom2D.vector exists:
+6. Once all the spectrum files have been created, make sure that 6-atom2D.vector exists:
 
-`$ ls | grep *.vector`
+ `ls | grep *.vector`
 
      [stud2@feynman f2b]$ ls | grep *.vector
      6-atom2D.vector
