@@ -12,13 +12,13 @@ This tutorial should take roughly 10min to complete (steps 1-10). The time was b
 
  or -h for help
 
-**4)** Run the calculations:
+4. Run regular SCF calculation:
 
-`$ run_lapw`
+ `run_lapw`
 
-**5)** Adjust 6-atom2D.vector according to 6-atom2D.klist_band
+5. Adjust generate the vector file (6-atom2D.vector) for the list of k-points in _6-atom2D.klist_band_
 
-`$ x lapw1 -band`
+ `x lapw1 -band`
 
 This adjusts the .vector file to only include K-points that interest us the most and can be seen on the following image:
 
