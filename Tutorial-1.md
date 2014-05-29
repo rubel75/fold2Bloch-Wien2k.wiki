@@ -1,4 +1,4 @@
-### Tutorial 1: Lattice of Hydrogen atoms
+### Lattice of Hydrogen atoms
 
 This tutorial should take roughly 10min to complete (Steps 1-10). The time was based on 4 thread processing.
 
