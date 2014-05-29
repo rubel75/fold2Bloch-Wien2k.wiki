@@ -2,11 +2,11 @@ This tutorial should take roughly 10min to complete (steps 1-10). The time was b
 
 1. Create a working directory called /6-atom2D
 
-   `mkdir 6-atom2D`
+ `mkdir 6-atom2D`
 
-**2)** Download 6-atom2D.struct and 6-atom2D.klist_band files from (https://github.com/rubel75/fold2Bloch/tree/master/Utils/Tutorials/Tutorial%201) into your working directory.
+2. Download 6-atom2D.struct and 6-atom2D.klist_band files from (https://github.com/rubel75/fold2Bloch/tree/master/Utils/Tutorials/Tutorial%201) into your working directory.
 
-**3)** Run initialization:
+3. Run initialization:
 
 `$ init_lapw -b -numk 100`
 
