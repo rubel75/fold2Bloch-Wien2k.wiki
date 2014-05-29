@@ -20,13 +20,13 @@ This tutorial should take roughly 10min to complete (steps 1-10). The time was b
 
  `x lapw1 -band`
 
- Please make shire that the `SCRATCH` variable points to your work directory. The list of k-points spans the path shown on the figure below.
+ Please make shure that the `SCRATCH` variable points to your work directory. The list of k-points spans the path shown on the figure below.
 
  ![](https://github.com/rubel75/fold2Bloch/raw/master/Utils/Tutorials/Tutorial%201/Images/f2b.PNG)
 
-6. Once all the spectrum files have been created, make sure that 6-atom2D.vector exists:
+6. Once LPAW1 finishes, make sure that the vector file is created:
 
- `ls | grep *.vector`
+ `ls -l *.vector`
 
      [stud2@feynman f2b]$ ls | grep *.vector
      6-atom2D.vector
