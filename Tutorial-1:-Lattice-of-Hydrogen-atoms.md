@@ -104,6 +104,10 @@ This tutorial should take roughly 10min to complete (steps 1-10). The time was b
 
  The complete 6-atom2D.unfolded can be found here: [6-atom2D.unfolded](https://github.com/rubel75/fold2Bloch/blob/master/Utils/Tutorials/Tutorial%201/6-atom2D.unfolded)
 
-10. We can plot the infolded band structure using the MATLAB script [ubs.m](https://github.com/rubel75/fold2Bloch/blob/master/Utils/ubs.m) along the k-path  you should have a parabola just like the one below:
+10. We can plot the infolded band structure using the MATLAB script [ubs.m](https://github.com/rubel75/fold2Bloch/blob/master/Utils/ubs.m) along the k-path
+
+ 
+
+ you should have a parabola just like the one below:
 
 ![](https://github.com/rubel75/fold2Bloch/raw/master/Utils/Tutorials/Tutorial%201/Images/Graph.PNG)
