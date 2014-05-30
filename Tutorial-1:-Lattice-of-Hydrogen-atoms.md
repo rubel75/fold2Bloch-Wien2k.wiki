@@ -86,25 +86,24 @@ This tutorial should take roughly 10min to complete (steps 1-10). The time was b
  >       Data format: KX, KY, KZ, Eigenvalue(Ry), Weight
  >       6-atom2D.klist matches the vector file
 
-Notice how it says "**6-atom2D.klist matches the vector files**", indicating that **.klist** and **.vector** files have the same number of k-points.
+ Notice the message "**6-atom2D.klist matches the vector files**", which indicates that **.klist** and **.vector** files have the same number of k-points.
 
-**11)** Compare the data from **6-atom2D.unfolded** that was just created with the following:
+9. The newly created file **6-atom2D.unfolded** contains the list of unfolded k-points, corresponding eigenvalues (Ry) and weights (0...1):
 
-(The complete 6-atom2D.unfolded can be found here: https://github.com/rubel75/fold2Bloch/blob/master/Utils/Tutorials/Tutorial%201/6-atom2D.unfolded)
+ >      [stud2@feynman f2b]$ head 6-atom2D.unfolded
+ >      0.000000   0.454545   0.000000  -0.874353   0.000000
+ >      0.000000   0.454545   0.333333  -0.874353   0.000000
+ >      0.000000   0.454545  -0.333333  -0.874353   0.000000
+ >      0.000000  -0.045455   0.000000  -0.874353   1.000000
+ >      0.000000  -0.045455   0.333333  -0.874353   0.000000
+ >      0.000000  -0.045455  -0.333333  -0.874353   0.000000
+ >      0.000000   0.454545   0.000000  -0.424257   0.000000
+ >      0.000000   0.454545   0.333333  -0.424257   0.000000
+ >      0.000000   0.454545  -0.333333  -0.424257   0.000000
+ >      0.000000  -0.045455   0.000000  -0.424257   0.000000 
 
->      [stud2@feynman f2b]$ head 6-atom2D.unfolded
->      0.000000   0.454545   0.000000  -0.874353   0.000000
->      0.000000   0.454545   0.333333  -0.874353   0.000000
->      0.000000   0.454545  -0.333333  -0.874353   0.000000
->      0.000000  -0.045455   0.000000  -0.874353   1.000000
->      0.000000  -0.045455   0.333333  -0.874353   0.000000
->      0.000000  -0.045455  -0.333333  -0.874353   0.000000
->      0.000000   0.454545   0.000000  -0.424257   0.000000
->      0.000000   0.454545   0.333333  -0.424257   0.000000
->      0.000000   0.454545  -0.333333  -0.424257   0.000000
->      0.000000  -0.045455   0.000000  -0.424257   0.000000
+ The complete 6-atom2D.unfolded can be found here: https://github.com/rubel75/fold2Bloch/blob/master/Utils/Tutorials/Tutorial%201/6-atom2D.unfolded
 
-
-You can plot the data in 6-atom2D.unfolded using the ubs.m script (https://github.com/rubel75/fold2Bloch/blob/master/Utils/ubs.m) and you should have a parabola just like the one below:
+10. You can plot the data in 6-atom2D.unfolded using the ubs.m script (https://github.com/rubel75/fold2Bloch/blob/master/Utils/ubs.m) and you should have a parabola just like the one below:
 
 ![](https://github.com/rubel75/fold2Bloch/raw/master/Utils/Tutorials/Tutorial%201/Images/Graph.PNG)
