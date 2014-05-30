@@ -4,7 +4,7 @@ This tutorial should take roughly 10min to complete (steps 1-10). The time was b
  
  `mkdir tutorial_1`
 
-2. Download **6-atom2D.struct** and **6-atom2D.klist_band** files from (https://github.com/rubel75/fold2Bloch/tree/master/Utils/Tutorials/Tutorial_1) into your working directory.
+2. Download **6-atom2D.struct** and **6-atom2D.klist_band** files from (https://github.com/rubel75/fold2Bloch/tree/master/Tutorials/Tutorial_1) into your working directory.
 
 3. Run Wien2k initialization:
 
@@ -22,7 +22,7 @@ This tutorial should take roughly 10min to complete (steps 1-10). The time was b
 
  Please make sure that the `SCRATCH` variable points to your work directory. The list of k-points spans the path shown on the figure below.
 
- ![](https://github.com/rubel75/fold2Bloch/raw/master/Utils/Tutorials/Tutorial_1/Images/f2b.PNG)
+ ![](https://github.com/rubel75/fold2Bloch/raw/master/Tutorials/Tutorial_1/Images/f2b.PNG)
 
 6. Once LAPW1 finishes, make sure that the vector file is created:
 
@@ -102,7 +102,7 @@ This tutorial should take roughly 10min to complete (steps 1-10). The time was b
  >      0.000000   0.454545  -0.333333  -0.424257   0.000000
  >      0.000000  -0.045455   0.000000  -0.424257   0.000000 
 
- The complete 6-atom2D.unfolded can be found here: [6-atom2D.unfolded](https://github.com/rubel75/fold2Bloch/blob/master/Utils/Tutorials/Tutorial_1/6-atom2D.unfolded)
+ The complete 6-atom2D.unfolded can be found here: [6-atom2D.unfolded](https://github.com/rubel75/fold2Bloch/blob/master/Tutorials/Tutorial_1/6-atom2D.unfolded)
 
 10. We can plot the infolded band structure using the MATLAB script [ubs.m](https://github.com/rubel75/fold2Bloch/blob/master/Utils/ubs.m) along the k-path
  ```matlab
@@ -112,4 +112,4 @@ This tutorial should take roughly 10min to complete (steps 1-10). The time was b
  ```
  The resultant band structure should resample a cosine-like disperion relation inherent to s-states
 
- ![](https://github.com/rubel75/fold2Bloch/raw/master/Utils/Tutorials/Tutorial_1/Images/Graph.PNG)
+ ![](https://github.com/rubel75/fold2Bloch/raw/master/Tutorials/Tutorial_1/Images/Graph.PNG)
