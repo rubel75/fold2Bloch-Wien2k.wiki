@@ -28,19 +28,19 @@ This tutorial should take roughly 10min to complete (steps 1-10). The time was b
 
  `ls -l *.vector`
 
-     [stud2@feynman f2b]$ ls | grep *.vector
-     6-atom2D.vector
+ The vector files are usually large. In this case the volume is ... MB.
 
 
-**7)** Create a new directory within /6-atom2D called f2b:
+7. Create a new sub-directory `f2b`:
 
-`$ mkdir f2b`
+ `$ mkdir f2b`
 
-**8)** Copy 6-atom2D.vector, .struct and .klist_band files to the f2b directory and then go there:
+ and copy *.vector, *.struct and *.klist_band files to the f2b directory
 
-`$ cp 6-atom2D.vector 6-atom2D.struct 6-atom2D.klist_band f2b`
-
-`$ cd f2b`
+ ```
+ cp 6-atom2D.vector 6-atom2D.struct 6-atom2D.klist_band f2b
+ cd f2b
+ ```
 
 **9)** Rename 6-atom2D.klist_band to 6.atom2D.klist:
 
