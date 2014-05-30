@@ -4,7 +4,7 @@ This tutorial should take roughly 10min to complete (steps 1-10). The time was b
  
  `mkdir 6-atom2D`
 
-2. Download _6-atom2D.struct_ and _6-atom2D.klist_band_ files from (https://github.com/rubel75/fold2Bloch/tree/master/Utils/Tutorials/Tutorial%201) into your working directory.
+2. Download **6-atom2D.struct** and **6-atom2D.klist_band** files from (https://github.com/rubel75/fold2Bloch/tree/master/Utils/Tutorials/Tutorial%201) into your working directory.
 
 3. Run Wien2k initialization:
 
@@ -16,33 +16,33 @@ This tutorial should take roughly 10min to complete (steps 1-10). The time was b
 
  `run_lapw`
 
-5. Adjust generate the vector file (6-atom2D.vector) for the list of k-points in _6-atom2D.klist_band_
+5. Adjust generate the vector file (6-atom2D.vector) for the list of k-points in **6-atom2D.klist_band**
 
  `x lapw1 -band`
 
- Please make shure that the `SCRATCH` variable points to your work directory. The list of k-points spans the path shown on the figure below.
+ Please make sure that the `SCRATCH` variable points to your work directory. The list of k-points spans the path shown on the figure below.
 
  ![](https://github.com/rubel75/fold2Bloch/raw/master/Utils/Tutorials/Tutorial%201/Images/f2b.PNG)
 
-6. Once LPAW1 finishes, make sure that the vector file is created:
+6. Once LAPW1 finishes, make sure that the vector file is created:
 
  `ls -l *.vector`
 
  The vector files are usually large. In this case the volume is ... MB.
 
 
-7. Create a new sub-directory `f2b`:
+7. Create a new sub-directory **f2b**:
 
  `mkdir f2b`
 
- and copy *.vector, *.struct and *.klist_band files to the f2b directory
+ and copy ***.vector**, ***.struct** and ***.klist_band** files to the f2b directory
 
  ```
  cp 6-atom2D.vector 6-atom2D.struct 6-atom2D.klist_band f2b
  cd f2b
  ```
 
- Rename 6-atom2D.klist_band to 6.atom2D.klist:
+ Rename **6-atom2D.klist_band** to **6.atom2D.klist**:
 
  `mv 6-atom2D.klist_band 6-atom2D.klist`
 
