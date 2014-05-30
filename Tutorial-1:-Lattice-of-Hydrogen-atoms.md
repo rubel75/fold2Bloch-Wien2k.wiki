@@ -1,7 +1,7 @@
 This tutorial should take roughly 10min to complete (steps 1-10). The time was based on 4 thread processing.
 
 1. Create a working directory called /6-atom2D
-
+ 
  `mkdir 6-atom2D`
 
 2. Download _6-atom2D.struct_ and _6-atom2D.klist_band_ files from (https://github.com/rubel75/fold2Bloch/tree/master/Utils/Tutorials/Tutorial%201) into your working directory.
@@ -112,4 +112,4 @@ This tutorial should take roughly 10min to complete (steps 1-10). The time was b
  ```
  The resultant band structure should resample a cosine-like disperion relation inherent to s-states
 
-![](https://github.com/rubel75/fold2Bloch/raw/master/Utils/Tutorials/Tutorial%201/Images/Graph.PNG =250x160)
+![](https://github.com/rubel75/fold2Bloch/raw/master/Utils/Tutorials/Tutorial%201/Images/Graph.PNG)
