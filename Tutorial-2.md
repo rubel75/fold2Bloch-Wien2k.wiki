@@ -5,7 +5,7 @@
 
 `mkdir Ga8As7Bi1`
 
-**2)** Download Ga8As7Bi1.struct and Ga8As7Bi1.klist_band files from (https://github.com/rubel75/fold2Bloch/tree/master/Utils/Tutorials/Tutorial%202) into your working directory.
+**2)** Download Ga8As7Bi1.struct and Ga8As7Bi1.klist_band files from (https://github.com/rubel75/fold2Bloch/tree/master/Utils/Tutorials/Tutorial_2) into your working directory.
 
 **3)** Run initialization:
 
