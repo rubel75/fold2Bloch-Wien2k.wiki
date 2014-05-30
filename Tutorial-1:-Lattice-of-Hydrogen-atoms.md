@@ -112,4 +112,4 @@ This tutorial should take roughly 10min to complete (steps 1-10). The time was b
  ```
  The resultant band structure should resample a cosine-like disperion relation inherent to s-states
 
- ![](https://github.com/rubel75/fold2Bloch/raw/master/Utils/Tutorials/Tutorial%201/Images/Graph.PNG)
+ ![](https://github.com/rubel75/fold2Bloch/raw/master/Utils/Tutorials/Tutorial_1/Images/Graph.PNG)
