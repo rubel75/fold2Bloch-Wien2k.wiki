@@ -1,6 +1,6 @@
 This tutorial should take roughly 10min to complete (steps 1-10). The time was based on 4 thread processing.
 
-1. Create a working directory called /6-atom2D
+1. Create a working directory called **6-atom2D**
  
  `mkdir 6-atom2D`
 
