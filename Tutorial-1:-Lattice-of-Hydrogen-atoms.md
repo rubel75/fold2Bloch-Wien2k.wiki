@@ -110,8 +110,6 @@ This tutorial should take roughly 10min to complete (steps 1-10). The time was b
           0 0 0; ...
           0 0 1/2];
  ```
- 
-
- you should have a parabola just like the one below:
+ The resultant band structure should resample a cosine-like disperion relation inherent to s-states
 
 ![](https://github.com/rubel75/fold2Bloch/raw/master/Utils/Tutorials/Tutorial%201/Images/Graph.PNG)
