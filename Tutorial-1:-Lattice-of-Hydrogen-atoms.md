@@ -33,7 +33,7 @@ This tutorial should take roughly 10min to complete (steps 1-10). The time was b
 
 7. Create a new sub-directory `f2b`:
 
- `$ mkdir f2b`
+ `mkdir f2b`
 
  and copy *.vector, *.struct and *.klist_band files to the f2b directory
 
@@ -42,13 +42,13 @@ This tutorial should take roughly 10min to complete (steps 1-10). The time was b
  cd f2b
  ```
 
-**9)** Rename 6-atom2D.klist_band to 6.atom2D.klist:
+ Rename 6-atom2D.klist_band to 6.atom2D.klist:
 
-`$ mv 6-atom2D.klist_band 6-atom2D.klist` 
+ `mv 6-atom2D.klist_band 6-atom2D.klist`
 
-(Note: if the **6-atom2D.klist** has been tampered with or is missing, **fold2Bloch** will still run and perform all the calculations, but it will advise you if it's missing or the number of K-points is inconsistent with the **6-atom2D.vector**)
+ (Note: if the **6-atom2D.klist** has been tampered with or is missing, **fold2Bloch** will still run and perform all the calculations, but it will advise you if it's missing or the number of K-points is inconsistent with the **6-atom2D.vector**)
 
-**10)** Now that we have all the files we can run **fold2Bloch**:
+8. Now that we have all the files we can run **fold2Bloch**:
 
 `$ ~/fold2Bloch/fold2Bloch -c 6-atom2D.vector 1:2:3`
 
