@@ -115,7 +115,7 @@ Notice how it says "**Ga8As7Bi1.klist matches the vector files**", indicating th
 
 **11)** Compare the data from **Ga8As7Bi1.unfolded** that was just created with the following:
 
-(The complete Ga8As7Bi1.unfolded can be found here: https://github.com/rubel75/fold2Bloch/blob/master/Utils/Tutorials/Tutorial%202/Ga8As7Bi1.unfolded)
+(The complete Ga8As7Bi1.unfolded can be found here: https://github.com/rubel75/fold2Bloch/blob/master/Utils/Tutorials/Tutorial_2/Ga8As7Bi1.unfolded)
 
 >     [stud2@feynman f2b]$ head Ga8As7Bi1.unfolded
 >      0.250000   0.000000   0.000000  -2.202982   0.092030
