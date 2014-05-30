@@ -48,7 +48,7 @@ This tutorial should take roughly 10min to complete (steps 1-10). The time was b
 
  (Note: if the **6-atom2D.klist** has been tampered with or is missing, **fold2Bloch** will still run and perform all the calculations, but it will advise you if it's missing or the number of K-points is inconsistent with the **6-atom2D.vector**)
 
-8. Now that we have all the files in place, we can run **fold2Bloch**:
+8. Now that we have all the files in place and can run *fold2Bloch*:
 
  `~/fold2Bloch/fold2Bloch -c 6-atom2D.vector 1:2:3`
 
