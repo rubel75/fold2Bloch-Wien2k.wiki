@@ -28,7 +28,7 @@ This tutorial should take roughly 10min to complete (steps 1-10). The time was b
 
  `ls -l *.vector`
 
- The vector files are usually large. In this case the volume is ... MB.
+ The vector files are usually large. In this case the volume is 5,993 KB, but in real scenario they reach over 1 GB.
 
 
 7. Create a new sub-directory **f2b**:
