@@ -133,4 +133,4 @@ Notice how it says "**Ga8As7Bi1.klist matches the vector files**", indicating th
 
 You can plot the data in Ga8As7Bi1.unfolded using the [ubs.m](https://github.com/rubel75/fold2Bloch/blob/master/Utils/ubs.m) script and you should have a graph just like the one below:
 
-![](https: coming soon)
+![](https://github.com/rubel75/fold2Bloch/raw/master/Tutorials/Tutorial_2/Images/Graph.PNG)
