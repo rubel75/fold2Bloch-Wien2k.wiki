@@ -31,7 +31,7 @@ Example:
 
 Below are three randomly selected parts from an output file. The data is presented as follows (from left to right columns):
 
-    New K Values (x, y, z)           Eigenvalue  Weight
+    New K Values (x, y, z)           Eig. (Ry)  Weight
     0.000000   0.000000   0.000000  -0.884864   1.000000
     0.000000   0.000000   1.000000  -0.884864   0.000000
     0.000000   0.000000  -1.000000  -0.884864   0.000000
