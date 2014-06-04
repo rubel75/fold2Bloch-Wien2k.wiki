@@ -11,18 +11,15 @@ Go to the directory where fold2Bloch.f90 is located. Then type the following:
 
 The program unfolder is executed by invoking the following command from the directory of the case file:
 
-**`./fold2Bloch [-r/-c] case.vector[_1] x:y:z`**
+**`fold2Bloch [-r/-c] case.vector[_1] x:y:z`**
 
 Where:
-
- **“./”** represents the program’s directory
 
  **[-r]** is an option indicating real calculation
 
  **[-c]** is an option indicating complex calculation (default)
 
- **.vector[_1]** can also be written as .vector_up/_down and so on
-         depending on the case
+ **.vector[_1]** can also be written as .vector_up/_down and so on depending on the case
 
  **x:y:z** are integer values( >0) that represent a multiplicity in the corresponding direction used when constructing the super-cell; separated by “**:**”
 
