@@ -35,14 +35,14 @@ This tutorial should take roughly 60min to complete. The time was based on 4 thr
 
 8. Copy **Ga8As7Bi1.vector**, **Ga8As7Bi1.struct** and **Ga8As7Bi1.klist_band** files to the **f2b** directory and then go there:
 
- '''
+ ```
  cp Ga8As7Bi1.vector Ga8As7Bi1.struct Ga8As7Bi1.klist_band f2b
  cd f2b
- '''
+ ```
 
-**9)** Rename Ga8As7Bi1.klist_band to Ga8As7Bi1.klist:
+9. Rename Ga8As7Bi1.klist_band to Ga8As7Bi1.klist:
 
-`$ mv Ga8As7Bi1.klist_band Ga8As7Bi1.klist` 
+ `mv Ga8As7Bi1.klist_band Ga8As7Bi1.klist` 
 
 (Note: if the **Ga8As7Bi1.klist** has been tampered with or is missing, **fold2Bloch** will still run and perform all the calculations, but it will advise you if it's missing or the number of K-points is inconsistent with the **Ga8As7Bi1.vector**)
 
