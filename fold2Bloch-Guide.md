@@ -1,6 +1,6 @@
 This program is intended to unfold the first-principle band structure of supercells obtained with [WIEN2k](http://www.wien2k.at/). It computed the Bloch spectral weight, which amounts to a Bloch k-character of the particular energy eigenstates. It is implied that the supercell is constructed from the primitive unit cell by repeating it NX, NY, NZ times along the corresponding axes. This information is also used for unfolding. The spectral weight is computed based on the plane wave coefficients read from a vector-file. Results of the calculations a stored in the file **case.unfolded**, which contains the unfolded k-points, eigenvalues and the Bloch weights. Since the obtained band structure is somewhat different from the regular one, a set of utilities is provided in order to assist with visualization.
 
-### **Compiling Instructions**
+### Compiling Instructions
 
 
 Go to the directory where fold2Bloch.f90 is located. Then type the following:
@@ -26,11 +26,11 @@ Where:
 
 **x:y:z** are integer values( >0) that represent a multiplicity in the corresponding direction used when constructing the super-cell; separated by “**:**”
 
-Ex.
+### Execution
 
 **`/home/fold2Bloch/fold2Bloch –r 6-atoms.vector 1:2:3`**
 
-### **Output Sample**
+### Output Sample
 
 Below are three randomly selected parts from an output file. The data is presented as follows (from left to right columns):
 
