@@ -43,68 +43,31 @@ This tutorial should take roughly 60min to complete. The time was based on 4 thr
 
  `mv Ga8As7Bi1.klist_band Ga8As7Bi1.klist` 
 
-(Note: if the **Ga8As7Bi1.klist** has been tampered with or is missing, **fold2Bloch** will still run and perform all the calculations, but it will advise you if it's missing or the number of K-points is inconsistent with the **Ga8As7Bi1.vector**)
+ (Note: if the **Ga8As7Bi1.klist** has been tampered with or is missing, **fold2Bloch** will still run and perform all the calculations, but it will advise you if it's missing or the number of K-points is inconsistent with the **Ga8As7Bi1.vector**)
 
-**10)** Now that we have all the files we can run **fold2Bloch**:
+10. Now that we have all the files we can run **fold2Bloch**:
 
-`$ ~/fold2Bloch/fold2Bloch -c Ga8As7Bi1.vector 2:2:2`
+ `~/fold2Bloch/fold2Bloch -c Ga8As7Bi1.vector 2:2:2`
 
+ Here 2:2:2 refers to the supercell, which was constructed by repeating the primitive cell twice along Y-axis and three times along Z-axis. The option `-c` indicates complex calculation (default); for real calculation you do need to specify `-r` option. After running **fold2Bloch**, you should see the following output:
 
-(Note: You do not need to indicate `-c` (complex calculation) because it is default, however, you do need to indicate `-r` if the calculation is REAL)
-
-After running **fold2Bloch**, you should see the following:
-
->                 ***********************
->                 ** Fold2Bloch V 1.05 **
->                 ** Build May 20, 2014 **
->                 ***********************
->       Complex calculation indicated
->       FILE TO PROCESS: Ga8As7Bi1.vector
->       /\/\/\ UNFOLDING VECTOR FILE /\/\/\
->       Processing K-Point: 0.500 0.000 0.000
->       Processing K-Point: 0.444 0.000 0.000
->       Processing K-Point: 0.389 0.000 0.000
->       Processing K-Point: 0.333 0.000 0.000
->       Processing K-Point: 0.278 0.000 0.000
->       Processing K-Point: 0.222 0.000 0.000
->       Processing K-Point: 0.167 0.000 0.000
->       Processing K-Point: 0.111 0.000 0.000
->       Processing K-Point: 0.056 0.000 0.000
->       Processing K-Point: 0.000 0.000 0.000
->       Processing K-Point:-0.056 0.000 0.000
->       Processing K-Point:-0.111 0.000 0.000
->       Processing K-Point:-0.167 0.000 0.000
->       Processing K-Point:-0.222 0.000 0.000
->       Processing K-Point:-0.278 0.000 0.000
->       Processing K-Point:-0.333 0.000 0.000
->       Processing K-Point:-0.389 0.000 0.000
->       Processing K-Point:-0.444 0.000 0.000
->       Processing K-Point: 0.500 0.500 0.000
->       Processing K-Point: 0.455 0.455 0.000
->       Processing K-Point: 0.409 0.409 0.000
->       Processing K-Point: 0.364 0.364 0.000
->       Processing K-Point: 0.318 0.318 0.000
->       Processing K-Point: 0.273 0.273 0.000
->       Processing K-Point: 0.227 0.227 0.000
->       Processing K-Point: 0.182 0.182 0.000
->       Processing K-Point: 0.136 0.136 0.000
->       Processing K-Point: 0.091 0.091 0.000
->       Processing K-Point: 0.045 0.045 0.000
->       Processing K-Point:-0.045-0.045 0.000
->       Processing K-Point:-0.091-0.091 0.000
->       Processing K-Point:-0.136-0.136 0.000
->       Processing K-Point:-0.182-0.182 0.000
->       Processing K-Point:-0.227-0.227 0.000
->       Processing K-Point:-0.273-0.273 0.000
->       Processing K-Point:-0.318-0.318 0.000
->       Processing K-Point:-0.364-0.364 0.000
->       Processing K-Point:-0.409-0.409 0.000
->       Processing K-Point:-0.455-0.455 0.000
->       \/\/\/ UNFOLDING FINISHED SUCCESSFULLY \/\/\/
->       Number of K points processed:          39
->       Data was written to: Ga8As7Bi1.unfolded
->       Data format: KX, KY, KZ, Eigenvalue(Ry), Weight
->       Ga8As7Bi1.klist matches the vector file.
+ >                 ***********************
+ >                 ** Fold2Bloch V 1.05 **
+ >                 ** Build May 20, 2014 **
+ >                 ***********************
+ >       Complex calculation indicated
+ >       FILE TO PROCESS: Ga8As7Bi1.vector
+ >       /\/\/\ UNFOLDING VECTOR FILE /\/\/\
+ >       Processing K-Point: 0.500 0.000 0.000
+ >       Processing K-Point: 0.444 0.000 0.000
+ >       Processing K-Point: 0.389 0.000 0.000
+ >       ...
+ >       Processing K-Point:-0.455-0.455 0.000
+ >       \/\/\/ UNFOLDING FINISHED SUCCESSFULLY \/\/\/
+ >       Number of K points processed:          39
+ >       Data was written to: Ga8As7Bi1.unfolded
+ >       Data format: KX, KY, KZ, Eigenvalue(Ry), Weight
+ >       Ga8As7Bi1.klist matches the vector file. 
 
 
 Notice how it says "**Ga8As7Bi1.klist matches the vector files**", indicating that **.klist** and **.vector** files have the same number of k-points.
