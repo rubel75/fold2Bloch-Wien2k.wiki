@@ -22,23 +22,23 @@ This tutorial should take roughly 60min to complete. The time was based on 4 thr
 
 ![](https:coming soon)
 
-**6)** Once all the spectrum files have been created, make sure that 6-atom2D.vector exists:
+6. Once LAPW1 finishes, make sure that the vector file is created:
 
-`$ ls | grep *.vector`
+ `ls -l *.vector`
 
-     [stud2@feynman f2b]$ ls | grep *.vector
-     Ga8As7Bi1.vector
+ The vector files are usually large. In this case the volume is only ... MB, but for 100 supercells can easily reach 20 GB.
 
 
-**7)** Create a new directory within /6-atom2D called f2b:
+7. Create a sub-directory **f2b**:
 
-`$ mkdir f2b`
+ `mkdir f2b`
 
-**8)** Copy Ga8As7Bi1.vector, .struct and .klist_band files to the f2b directory and then go there:
+8. Copy **Ga8As7Bi1.vector**, **Ga8As7Bi1.struct** and **Ga8As7Bi1.klist_band** files to the **f2b** directory and then go there:
 
-`$ cp Ga8As7Bi1.vector Ga8As7Bi1.struct Ga8As7Bi1.klist_band f2b`
-
-`$ cd f2b`
+ '''
+ cp Ga8As7Bi1.vector Ga8As7Bi1.struct Ga8As7Bi1.klist_band f2b
+ cd f2b
+ '''
 
 **9)** Rename Ga8As7Bi1.klist_band to Ga8As7Bi1.klist:
 
