@@ -7,7 +7,7 @@ Go to the directory where fold2Bloch.f90 is located. Then type the following:
 
 **`ifort -warn all -free fold2Bloch.f90 -o fold2Bloch`**
 
-**Execution**
+### Execution
 
 The program unfolder is executed by invoking the following command from the directory of the case file:
 
@@ -26,7 +26,7 @@ Where:
 
  **x:y:z** are integer values( >0) that represent a multiplicity in the corresponding direction used when constructing the super-cell; separated by “**:**”
 
-### Execution
+Example:
 
 **`/home/fold2Bloch/fold2Bloch –r 6-atoms.vector 1:2:3`**
 
