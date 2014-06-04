@@ -30,7 +30,7 @@ Ex.
 
 **`/home/fold2Bloch/fold2Bloch –r 6-atoms.vector 1:2:3`**
 
-# **Output Sample**
+### **Output Sample**
 
 Below are three randomly selected parts from an output file. The data is presented as follows (from left to right columns):
 
