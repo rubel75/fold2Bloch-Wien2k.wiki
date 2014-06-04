@@ -15,16 +15,16 @@ The program unfolder is executed by invoking the following command from the dire
 
 Where:
 
-**“./”** represents the program’s directory
+ **“./”** represents the program’s directory
 
-**[-r]** is an option indicating real calculation
+ **[-r]** is an option indicating real calculation
 
-**[-c]** is an option indicating complex calculation (default)
+ **[-c]** is an option indicating complex calculation (default)
 
-**.vector[_1]** can also be written as .vector_up/_down and so on
+ **.vector[_1]** can also be written as .vector_up/_down and so on
          depending on the case
 
-**x:y:z** are integer values( >0) that represent a multiplicity in the corresponding direction used when constructing the super-cell; separated by “**:**”
+ **x:y:z** are integer values( >0) that represent a multiplicity in the corresponding direction used when constructing the super-cell; separated by “**:**”
 
 ### Execution
 
