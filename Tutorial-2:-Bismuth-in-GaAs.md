@@ -20,7 +20,7 @@ This tutorial should take roughly 60min to complete. The time was based on 4 thr
 
  Please make sure that the `SCRATCH` variable points to your work directory. The list of k-points spans the path shown on the figure below.
 
-![](https:coming soon)
+ ![](https:coming soon)
 
 6. Once LAPW1 finishes, make sure that the vector file is created:
 
