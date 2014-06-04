@@ -1,27 +1,24 @@
-# Tutorial 2
-### This tutorial should take roughly 60min to complete (Steps 1-10). The time was based on 4 thread processing.
+This tutorial should take roughly 60min to complete. The time was based on 4 thread processing.
 
-**1)** Create a working directory called /tutorial_2
+1. Create a working directory called /tutorial_2
 
-`mkdir tutorial_2`
+ `mkdir tutorial_2`
 
-**2)** Download Ga8As7Bi1.struct and Ga8As7Bi1.klist_band files from (https://github.com/rubel75/fold2Bloch/tree/master/Tutorials/Tutorial_2) into your working directory.
+2. Download **Ga8As7Bi1.struct** and **Ga8As7Bi1.klist_band** files from (https://github.com/rubel75/fold2Bloch/tree/master/Tutorials/Tutorial_2) into your working directory.
 
-**3)** Run initialization:
+3. Run initialization:
 
-`$ init_lapw -b -numk 100`
+ `init_lapw -b -numk 100`
 
- or -h for help
+4. Run the calculations:
 
-**4)** Run the calculations:
+ `run_lapw`
 
-`$ run_lapw`
+5. Recalculate the vector file (Ga8As7Bi1.vector) for the list of k-points in **Ga8As7Bi1.klist_band**
 
-**5)** Adjust Ga8As7Bi1.vector according to Ga8As7Bi1.klist_band
+ `x lapw1 -band`
 
-`$ x lapw1 -band`
-
-This adjusts the .vector file to only include K-points that interest us the most and can be seen on the following image:
+ Please make sure that the `SCRATCH` variable points to your work directory. The list of k-points spans the path shown on the figure below.
 
 ![](https:coming soon)
 
