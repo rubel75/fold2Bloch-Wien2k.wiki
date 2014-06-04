@@ -69,12 +69,9 @@ This tutorial should take roughly 60min to complete. The time was based on 4 thr
  >       Data format: KX, KY, KZ, Eigenvalue(Ry), Weight
  >       Ga8As7Bi1.klist matches the vector file. 
 
+ Notice how it says "**Ga8As7Bi1.klist matches the vector files**", indicating that **.klist** and **.vector** files have the same number of k-points.
 
-Notice how it says "**Ga8As7Bi1.klist matches the vector files**", indicating that **.klist** and **.vector** files have the same number of k-points.
-
-**11)** Compare the data from **Ga8As7Bi1.unfolded** that was just created with the following:
-
-(The complete output can be found here: [Ga8As7Bi1.unfolded](https://github.com/rubel75/fold2Bloch/blob/master/Tutorials/Tutorial_2/Ga8As7Bi1.unfolded))
+11. Compare the data from **Ga8As7Bi1.unfolded** that was just created with the following file: [Ga8As7Bi1.unfolded](https://github.com/rubel75/fold2Bloch/blob/master/Tutorials/Tutorial_2/Ga8As7Bi1.unfolded)
 
 >     [stud2@feynman f2b]$ head Ga8As7Bi1.unfolded
 >      0.250000   0.000000   0.000000  -2.202982   0.092030
