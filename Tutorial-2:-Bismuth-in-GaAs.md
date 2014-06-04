@@ -28,7 +28,6 @@ This tutorial should take roughly 60min to complete. The time was based on 4 thr
 
  The vector files are usually large. In this case the volume is only ... MB, but for 100 supercells can easily reach 20 GB.
 
-
 7. Create a sub-directory **f2b**:
 
  `mkdir f2b`
