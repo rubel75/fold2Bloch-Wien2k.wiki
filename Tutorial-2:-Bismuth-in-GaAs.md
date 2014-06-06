@@ -20,7 +20,7 @@ Here we create a 16-atoms (2x2x2) supercell of GaAs and replace a single As with
 
  Please make sure that the `SCRATCH` variable points to your work directory. The list of k-points spans the path shown on the figure below.
 
- ![](https:coming soon)
+ ![](https://github.com/rubel75/fold2Bloch/raw/master/Tutorials/Tutorial_2/Images/BZ.PNG)
 
 6. Once LAPW1 finishes, make sure that the vector file is created:
 
