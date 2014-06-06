@@ -2,6 +2,7 @@ This tutorial should take roughly 10min to complete. The time was based on 4 thr
 
 The following is the Hydrogen Supercell:
 
+![](https://github.com/rubel75/fold2Bloch/raw/master/Tutorials/Tutorial_1/Images/supercell.PNG)
 
 1. Create a working directory called **tutorial_1**
  
