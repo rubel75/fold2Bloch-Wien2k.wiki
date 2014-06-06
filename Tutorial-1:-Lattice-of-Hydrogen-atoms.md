@@ -1,5 +1,8 @@
 This tutorial should take roughly 10min to complete. The time was based on 4 thread processing.
 
+The following is the Hydrogen Supercell:
+
+
 1. Create a working directory called **tutorial_1**
  
  `mkdir tutorial_1`
