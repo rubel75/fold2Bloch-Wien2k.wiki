@@ -1,5 +1,9 @@
 Here we create a 16-atoms (2x2x2) supercell of GaAs and replace a single As with Bi. This corresponds to a Ga(AsBi) alloy with to approximately 12% of Bi. Then we compute the unfolded band structure and observe changes in the bands dispersion due to Bismuth incorporation. This tutorial should take roughly 60min to complete. The time was based on 4 thread processing.
 
+The following is the corresponding Supercell:
+
+![](https://github.com/rubel75/fold2Bloch/raw/master/Tutorials/Tutorial_2/Images/supercell%281%29.PNG)
+
 1. Create a working directory called /tutorial_2
 
  `mkdir tutorial_2`
