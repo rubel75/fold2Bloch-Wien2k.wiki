@@ -114,6 +114,6 @@ The following is the Hydrogen Supercell:
           0 0 0; ...
           0 0 1/2];
  ```
- The resultant band structure should resample a cosine-like disperion relation inherent to s-states
+ The resultant band structure should resemble a cosine-like disperion relation inherent to s-states
 
  ![](https://github.com/rubel75/fold2Bloch/raw/master/Tutorials/Tutorial_1/Images/Graph.PNG)
