@@ -11,3 +11,4 @@
 **4)** Compile the program:
 
 `$ ifort -warn all -traceback -free util.F fold2Bloch.F90 -o fold2Bloch`
+Note: use the same compiler as for WIEN2k
