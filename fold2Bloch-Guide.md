@@ -3,9 +3,9 @@ This program is intended to unfold the first-principle band structure of superce
 ### Compiling Instructions
 
 
-Go to the directory where fold2Bloch.f90 is located. Then type the following:
+Go to the directory where fold2Bloch.F90 is located. Then type the following:
 
-**`ifort -warn all -free fold2Bloch.f90 -o fold2Bloch`**
+**`ifort -warn all -free fold2Bloch.F90 -o fold2Bloch`**
 
 ### Execution
 
