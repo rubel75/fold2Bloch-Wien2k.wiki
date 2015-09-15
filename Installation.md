@@ -10,4 +10,4 @@
 
 **4)** Compile the program:
 
-`$ ifort -warn all - traceback -free util.F fold2Bloch.f90 -o fold2Bloch`
+`$ ifort -warn all -traceback -free util.F fold2Bloch.f90 -o fold2Bloch`
