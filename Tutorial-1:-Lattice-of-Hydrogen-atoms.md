@@ -88,15 +88,15 @@ The following is the Hydrogen Supercell:
  >       Processing K-Point: 0.000 0.000 0.067
  >       \/\/\/ UNFOLDING FINISHED SUCCESSFULLY \/\/\/
  >       Number of K points processed:          18
- >       Data was written to: 6-atom2D.unfolded
+ >       Data was written to: 6-atom2D.f2b
  >       Data format: KX, KY, KZ, Eigenvalue(Ry), Weight
  >       6-atom2D.klist matches the vector file
 
  Notice the message "**6-atom2D.klist matches the vector files**", which indicates that **.klist** and **.vector** files have the same number of k-points.
 
-9. The newly created file **6-atom2D.unfolded** contains the list of unfolded k-points, corresponding eigenvalues (Ry) and weights (0...1):
+9. The newly created file **6-atom2D.f2b** contains the list of unfolded k-points, corresponding eigenvalues (Ry) and weights (0...1):
 
- >      [stud2@feynman f2b]$ head 6-atom2D.unfolded
+ >      [stud2@feynman f2b]$ head 6-atom2D.f2b
  >      0.000000   0.454545   0.000000  -0.874353   0.000000
  >      0.000000   0.454545   0.333333  -0.874353   0.000000
  >      0.000000   0.454545  -0.333333  -0.874353   0.000000
@@ -108,7 +108,7 @@ The following is the Hydrogen Supercell:
  >      0.000000   0.454545  -0.333333  -0.424257   0.000000
  >      0.000000  -0.045455   0.000000  -0.424257   0.000000 
 
- The complete 6-atom2D.unfolded can be found here: [6-atom2D.unfolded](https://github.com/rubel75/fold2Bloch/blob/master/Tutorials/Tutorial_1/6-atom2D.unfolded)
+ The complete 6-atom2D.f2b can be found here: [6-atom2D.f2b](https://github.com/rubel75/fold2Bloch/blob/master/Tutorials/Tutorial_1/6-atom2D.f2b)
 
 10. We can plot the infolded band structure using the MATLAB script [ubs_dots.m](https://github.com/rubel75/fold2Bloch/blob/master/Utils/ubs_dots.m) along the k-path
  ```matlab
