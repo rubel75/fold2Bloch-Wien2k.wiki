@@ -20,13 +20,10 @@ The following is the Hydrogen Supercell:
 
  `run_lapw`
 
-5. Generate the vector file (6-atom2D.vector) for the list of k-points in **6-atom2D.klist_band**
-
- `x lapw1 -band`
-
- Please make sure that the `SCRATCH` variable points to your work directory. In the case of bash shell, just type
+5. Generate the vector file (6-atom2D.vector) for the list of k-points in **6-atom2D.klist_band** Please make sure that the `SCRATCH` variable points to your work directory. In the case of bash shell, just type
 
  `export SCRATCH=$PWD`
+ `x lapw1 -band`
 
  The list of k-points spans the path shown on the figure below.
 
