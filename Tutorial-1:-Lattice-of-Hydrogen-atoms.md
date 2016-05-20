@@ -20,7 +20,7 @@ The following is the Hydrogen Supercell:
 
  `run_lapw`
 
-5. Adjust generate the vector file (6-atom2D.vector) for the list of k-points in **6-atom2D.klist_band**
+5. Generate the vector file (6-atom2D.vector) for the list of k-points in **6-atom2D.klist_band**
 
  `x lapw1 -band`
 
