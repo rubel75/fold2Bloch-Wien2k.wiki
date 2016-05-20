@@ -61,36 +61,24 @@ The following is the Hydrogen Supercell:
  Here 1:2:3 refers to the supercell, which was constructed by repeating the primitive cell twice along Y-axis and three times along Z-axis. The option `-c` indicates complex calculation (default); for real calculation you do need to specify `-r` option.
 
  After running **fold2Bloch**, you should see the following output:
- >                 ***********************
- >                 ** Fold2Bloch V 1.05 **
- >                 ** Build May 20, 2014 **
- >                 ***********************
- >       Complex calculation indicated
- >       FILE TO PROCESS: 6-atom2D.vector
- >       /\/\/\ UNFOLDING VECTOR FILE /\/\/\
- >       Processing K-Point: 0.000 0.909 0.000
- >       Processing K-Point: 0.000 0.818 0.000
- >       Processing K-Point: 0.000 0.727 0.000
- >       Processing K-Point: 0.000 0.636 0.000
- >       Processing K-Point: 0.000 0.545 0.000
- >       Processing K-Point: 0.000 0.455 0.000
- >       Processing K-Point: 0.000 0.364 0.000
- >       Processing K-Point: 0.000 0.273 0.000
- >       Processing K-Point: 0.000 0.182 0.000
- >       Processing K-Point: 0.000 0.091 0.000
- >       Processing K-Point: 0.000 0.000 0.000
- >       Processing K-Point: 0.000 0.000 0.867
- >       Processing K-Point: 0.000 0.000 0.733
- >       Processing K-Point: 0.000 0.000 0.600
- >       Processing K-Point: 0.000 0.000 0.467
- >       Processing K-Point: 0.000 0.000 0.333
- >       Processing K-Point: 0.000 0.000 0.200
- >       Processing K-Point: 0.000 0.000 0.067
- >       \/\/\/ UNFOLDING FINISHED SUCCESSFULLY \/\/\/
- >       Number of K points processed:          18
- >       Data was written to: 6-atom2D.f2b
- >       Data format: KX, KY, KZ, Eigenvalue(Ry), Weight
- >       6-atom2D.klist matches the vector file
+ >		***********************
+ >		** Fold2Bloch V 1.05 **
+ >		** Build May 29, 2014 **
+ >		***********************
+ >     Complex calculation indicated
+ >     FILE TO PROCESS: 6-atom2D.vector                                                       
+ >     /\/\/\ UNFOLDING VECTOR FILE /\/\/\                              
+ >     Processing K-Point: 0.000 0.950 0.000
+ >     Processing K-Point: 0.000 0.900 0.000
+ >     ...
+ >     Processing K-Point: 0.000 0.000 0.133
+ >     Processing K-Point: 0.000 0.000 0.067
+ >
+ >     \/\/\/ UNFOLDING FINISHED SUCCESSFULLY \/\/\/
+ >     Number of K points processed:          34
+ >     Data was written to: 6-atom2D.f2b_01
+ >     Data format: KX, KY, KZ, Eigenvalue(Ry), Weight
+ >     6-atom2D.klist matches the vector file.
 
  Notice the message "**6-atom2D.klist matches the vector files**", which indicates that **.klist** and **.vector** files have the same number of k-points.
 
