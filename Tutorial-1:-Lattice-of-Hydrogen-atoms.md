@@ -1,4 +1,4 @@
-This tutorial should take roughly 10min to complete. The time was based on 4 thread processing.
+This tutorial should take roughly 10 min to complete. The time was based on 4 thread processing.
 
 The following is the Hydrogen Supercell:
 
