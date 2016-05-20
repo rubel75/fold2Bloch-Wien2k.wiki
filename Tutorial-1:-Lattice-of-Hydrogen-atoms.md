@@ -24,7 +24,11 @@ The following is the Hydrogen Supercell:
 
  `x lapw1 -band`
 
- Please make sure that the `SCRATCH` variable points to your work directory. The list of k-points spans the path shown on the figure below.
+ Please make sure that the `SCRATCH` variable points to your work directory. In the case of bash shell, just type
+
+ `export SCRATCH=$PWD`
+
+ The list of k-points spans the path shown on the figure below.
 
  ![](https://github.com/rubel75/fold2Bloch/raw/master/Tutorials/Tutorial_1/Images/f2b.PNG)
 
