@@ -6,7 +6,7 @@ The following is the Hydrogen Supercell:
 
 1. Create a working directory called **tutorial_1**
  
- `mkdir tutorial_1`
+ `mkdir 6-atom2D`
 
 2. Download **6-atom2D.struct** and **6-atom2D.klist_band** files from (https://github.com/rubel75/fold2Bloch/tree/master/Tutorials/Tutorial_1) into your working directory.
 
