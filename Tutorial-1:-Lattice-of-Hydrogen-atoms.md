@@ -4,7 +4,7 @@ The following is the Hydrogen Supercell:
 
 ![](https://github.com/rubel75/fold2Bloch/raw/master/Tutorials/Tutorial_1/Images/supercell.PNG)
 
-1. Create a working directory called **tutorial_1**
+1. Create a working directory called **6-atom2D**
  
  `mkdir 6-atom2D`
 
