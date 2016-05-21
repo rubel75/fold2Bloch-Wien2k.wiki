@@ -41,7 +41,7 @@ The following is the Hydrogen Supercell:
 
  `mkdir f2b`
 
- and copy ***.vector**, ***.struct** and ***.klist_band** files to the f2b directory
+ and copy *.vector, *.struct and *.klist_band files to the f2b directory
 
  ```
  cp 6-atom2D.vector 6-atom2D.struct 6-atom2D.klist_band f2b
