@@ -1,15 +1,13 @@
-1. Download "fold2Block.F90", "util.F", and "fetcharg.h" files.
+1. Clone the repository
 
-2. Create a directory called **fold2Bloch**
+  `git clone https://github.com/rubel75/fold2Bloch-Wien2k`
 
-  `$ mkdir fold2Bloch`
+2. Enter the directory
 
-3. Put the 3 downloaded files into newly created directory:
-
-  `$ mv fold2Bloch.F90 util.F fetcharg.h ~/fold2Bloch`
+  `cd fold2Bloch-Wien2k`
 
 4. Compile the program:
 
-  `$ ifort -warn all -traceback -free util.F fold2Bloch.F90 -o fold2Bloch`
+  `$ ifort -traceback -free util.F fold2Bloch.F90 -o fold2Bloch`
 
   Note: use the same compiler as for WIEN2k
