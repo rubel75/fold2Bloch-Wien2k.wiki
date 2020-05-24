@@ -1,35 +1,36 @@
 This program is intended to unfold the first-principle band structure of supercells obtained with [WIEN2k](http://www.wien2k.at/). It computed the Bloch spectral weight, which amounts to a Bloch k-character of the particular energy eigenstates. It is implied that the supercell is constructed from the primitive unit cell by repeating it NX, NY, NZ times along the corresponding axes. This information is also used for unfolding. The spectral weight is computed based on the plane wave coefficients read from a vector-file. Results of the calculations a stored in the file **case.f2b**, which contains the unfolded k-points, eigenvalues and the Bloch weights. Since the obtained band structure is somewhat different from the regular one, a set of utilities is provided in order to assist with visualization.
 
-### Compiling Instructions
-
-
-Go to the directory where fold2Bloch.F90 is located. Then type the following:
-
-**`ifort -warn all -free fold2Bloch.F90 -o fold2Bloch`**
-
 ### Execution
 
-The program unfolder is executed by invoking the following command from the directory of the case file:
+The program is executed from a command line in a directory of the case file. Possible modes are:
 
-**`fold2Bloch [-r/-c] case.vector[_1] x:y:z`**
+    fold2Bloch -h # get help
+
+    fold2Bloch -r case.vector[_1] x:y:z # real calculation (inversion symm.)
+
+    fold2Bloch -c case.vector[_1] x:y:z # complex calc. (no inv. symm.)
+
+    fold2Bloch case.vector[_1] x:y:z # complex calc. implied
+
+    fold2Bloch -so case.vectorsoup[_1] case.vectorsodn[_1] case.normsoup[_1] case.normsodn[_1] x:y:z # spin-orbit coupling
 
 Where:
 
- **[-r]** is an option indicating real calculation
+    [-r] is an option indicating real calculation
 
- **[-c]** is an option indicating complex calculation (default)
+    [-c] is an option indicating complex calculation (default)
 
- **.vector[_1]** can also be written as .vector_up/_down and so on depending on the case
+    case.vector[_1] is a wave function file (can also be written as case.vector[up/dn])
 
- **x:y:z** are integer values( >0) that represent a multiplicity in the corresponding direction used when constructing the super-cell; separated by “**:**”
+    x:y:z are integer values( >0) that represent a multiplicity in the corresponding direction used when constructing the super-cell; separated by colon “:”
 
 Example:
 
-**`/home/fold2Bloch/fold2Bloch –r 6-atoms.vector 1:2:3`**
+    /home/fold2Bloch-Wien2k/fold2Bloch –r 6-atoms.vector 1:2:3
 
 ### Output Sample
 
-Below are three randomly selected parts from an output file. The data is presented as follows (from left to right columns):
+Below are three randomly selected parts from an output `case.f2b` file. The data is presented as follows (from left to right columns):
 
     New K Values (x, y, z)           Eig. (Ry)  Weight
     0.000000   0.000000   0.000000  -0.884864   1.000000
