@@ -8,6 +8,10 @@
 
 4. Compile the program:
 
-  `$ ifort -traceback -free util.F fold2Bloch.F90 -o fold2Bloch`
+  `$ ifort -traceback -free util.F line_count.F90 NewK.F90 Sort.F90 SortC.F90 fold2Bloch.F90 -o fold2Bloch`
+  or for debugging
+  `ifort -g -traceback -check all -debug all -free util.F line_count.F90 NewK.F90 Sort.F90 SortC.F90 fold2Bloch.F90 -o fold2Bloch`
 
-  Note: use the same compiler as for WIEN2k
+Notes:
+* use the same compiler as for WIEN2k
+* gfortran compiler is note tested
