@@ -17,7 +17,3 @@
    or for debugging
 
    `ifort -g -traceback -check all -debug all -free util.F line_count.F90 NewK.F90 Sort.F90 SortC.F90 fold2Bloch.F90 -o fold2Bloch`
-
-Notes:
-* use the same compiler as for WIEN2k
-* gfortran compiler is note tested
