@@ -8,7 +8,11 @@
 
 4. Compile the program:
 
-   `ifort -traceback -free util.F line_count.F90 NewK.F90 Sort.F90 SortC.F90 fold2Bloch.F90 -o fold2Bloch`
+   `ifort -free util.F line_count.F90 NewK.F90 Sort.F90 SortC.F90 read_norms.F90 fold2Bloch.F90 -o fold2Bloch`
+
+   or
+
+   `gfortran -ffree-form util.F line_count.F90 NewK.F90 Sort.F90 SortC.F90 read_norms.F90 fold2Bloch.F90 -o fold2Bloch`
 
    or for debugging
 
