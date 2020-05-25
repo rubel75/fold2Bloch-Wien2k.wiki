@@ -21,3 +21,4 @@
 Tested with:
 * ifort v16.0.4
 * gfortran v5.4.0
+* WIEN2k v19.1
