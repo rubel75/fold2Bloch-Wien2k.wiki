@@ -18,6 +18,6 @@
 
    `ifort -g -traceback -check all -debug all -free util.F line_count.F90 NewK.F90 Sort.F90 SortC.F90 fold2Bloch.F90 -o fold2Bloch`
 
-Notes:
+Tested with:
 * ifort v16.0.4
 * gfortran v5.4.0
