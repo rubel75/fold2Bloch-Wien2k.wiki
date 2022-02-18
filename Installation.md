@@ -6,19 +6,14 @@
 
    `cd fold2Bloch-Wien2k`
 
-4. Compile the program:
+3. Compile the program using `makefile`. By default, the `makefile` is set up for Intel Fortran compiler `ifort`. To compile, simply execute:
 
-   `ifort -free util.F line_count.F90 NewK.F90 Sort.F90 SortC.F90 read_norms.F90 fold2Bloch.F90 -o fold2Bloch`
+   `make`
 
-   or
-
-   `gfortran -ffree-form util.F line_count.F90 NewK.F90 Sort.F90 SortC.F90 read_norms.F90 fold2Bloch.F90 -o fold2Bloch`
-
-   or for debugging
-
-   `ifort -g -traceback -check all -debug all -free util.F line_count.F90 NewK.F90 Sort.F90 SortC.F90 fold2Bloch.F90 -o fold2Bloch`
-
-Tested with:
-* ifort v16.0.4
-* gfortran v5.4.0
-* WIEN2k v19.1
+   For GNU Fortran, you need edit the `makefile` and uncomment lines
+   ```
+   # gfortran compiler
+   #FC = gfortran
+   #FLFLAGS = # none
+   #FCFLAGS = -ffree-form
+   ```
