@@ -10,7 +10,7 @@
 
    `make`
 
-   For GNU Fortran, you need edit the `makefile` and uncomment lines
+   For GNU Fortran, you need to edit the `makefile` and uncomment lines
    ```
    # gfortran compiler
    #FC = gfortran
