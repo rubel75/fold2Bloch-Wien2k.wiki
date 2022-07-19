@@ -103,7 +103,9 @@ The following is the Hydrogen Supercell:
  KPATH = [0 1/2 0; ...
           0 0 0; ...
           0 0 1/2];
- FOLDS = [1 2 3];
+ Dp2s = [1 0 0
+         0 2 0
+         0 0 3]; % transformation matrix used to transform a primitive cell to a supercell
  KLABEL = {'Y'; 'G'; 'Z'};
  finpt = '6-atom2D.f2b';
  Ef = 0.0460363511;
