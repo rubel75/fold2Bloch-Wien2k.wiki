@@ -56,7 +56,7 @@ The following is the Hydrogen Supercell:
 
 8. Now we have all the files in place and can run **fold2Bloch**:
 
- `~/fold2Bloch/fold2Bloch -c 6-atom2D.vector 1:2:3`
+ `~/fold2Bloch/fold2Bloch -c 6-atom2D.vector "''1 0 0:0 2 0:0 0 3''"`
 
  Here 1:2:3 refers to the supercell, which was constructed by repeating the primitive cell twice along Y-axis and three times along Z-axis. The option `-c` indicates complex calculation (default); for real calculation you do need to specify `-r` option.
 
