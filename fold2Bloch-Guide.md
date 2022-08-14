@@ -13,25 +13,25 @@ The program is executed from a command line in a directory of the case file. Pos
 
        # real calculation (inversion symm.)
        fold2Bloch -r case.vector[_1] ...
-           "''P11 P12 P13:P21 P22 P23:P31 P32 P33''"
+           "'P11 P12 P13:P21 P22 P23:P31 P32 P33'"
 
        # complex calc. (no inv. symm.)
        fold2Bloch -c case.vector[_1] ...
-           "''P11 P12 P13:P21 P22 P23:P31 P32 P33''"
+           "'P11 P12 P13:P21 P22 P23:P31 P32 P33'"
 
        # complex calc. implied
        fold2Bloch case.vector[_1] ...
-           "''P11 P12 P13:P21 P22 P23:P31 P32 P33''"
+           "'P11 P12 P13:P21 P22 P23:P31 P32 P33'"
 
        # spin-orbit coupling without -sp
        fold2Bloch -so case.vectorso[_1] case.vectorsodn[_1] ...
            case.normsoup[_1] case.normsodn[_1] ...
-           "''P11 P12 P13:P21 P22 P23:P31 P32 P33''" 
+           "'P11 P12 P13:P21 P22 P23:P31 P32 P33'" 
 
        # spin-orbit coupling with -sp
        fold2Bloch -so case.vectorsoup[_1] case.vectorsodn[_1] ...
            case.normsoup[_1] case.normsodn[_1] ...
-           "''P11 P12 P13:P21 P22 P23:P31 P32 P33''" 
+           "'P11 P12 P13:P21 P22 P23:P31 P32 P33'" 
 
 **Important**: Use quotations to input the [P] matrix exactly (!) as shown in this help. Here is a sample of the matrix for unfold `sqrt(2) x sqrt(2) x 1` cell: `"'1 -1 0:1 1 0:0 0 1'"` The determinant of [P] should be a positive integer number.
 
