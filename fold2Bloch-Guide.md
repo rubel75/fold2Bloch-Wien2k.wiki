@@ -33,7 +33,9 @@ The program is executed from a command line in a directory of the case file. Pos
            case.normsoup[_1] case.normsodn[_1] ...
            "'P11 P12 P13:P21 P22 P23:P31 P32 P33'" 
 
-**Important**: Use quotations to input the [P] matrix exactly (!) as shown in this help. Here is a sample of the matrix for unfold `sqrt(2) x sqrt(2) x 1` cell: `"'1 -1 0:1 1 0:0 0 1'"` The determinant of [P] should be a positive integer number.
+**Important**: Use quotations to input the [P] matrix exactly (!) as shown in this help. Here is a sample of the matrix for unfolding a `sqrt(2) x sqrt(2) x 2` cell: `"'1 -1 0:1 1 0:0 0 2'"` Requirements for the [P] transformation matrix:
+* The determinant of [P] should be a positive integer number.
+* All coefficients `P_ij` should be integer (positive, negative, or 0).
 
 Where:
 
