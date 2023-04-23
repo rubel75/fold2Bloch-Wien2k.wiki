@@ -58,7 +58,7 @@ The following is the Hydrogen Supercell:
 
  `~/fold2Bloch/fold2Bloch -c 6-atom2D.vector "'1 0 0:0 2 0:0 0 3'"`
 
- Here 1:2:3 refers to the supercell, which was constructed by repeating the primitive cell twice along Y-axis and three times along Z-axis. The option `-c` indicates complex calculation (default); for real calculation you do need to specify `-r` option.
+ Here 1, 2, 3 refers to the supercell, which was constructed by repeating the primitive cell once, twice, and three times along 1st, 2nd, and 3rd primitive lattice vectors. The option `-c` indicates complex calculation (default); for real calculation you do need to specify `-r` option.
 
  After running **fold2Bloch**, you should see the following output:
  >		***********************
