@@ -89,6 +89,6 @@ The following is the corresponding Supercell:
  >      0.250000   0.000000   0.000000  -2.202885   0.086495
  >      0.250000   0.000000   0.500000  -2.202885   0.12626
 
-12. You can plot the data in Ga8As7Bi1.unfolded using the [ubs_dots.m](https://github.com/rubel75/fold2Bloch/blob/master/Utils/ubs_dots.m) script and you should have a graph similar to the one below:
+12. You can plot the data in Ga8As7Bi1.unfolded using the [ubs_dots.m](https://github.com/rubel75/fold2Bloch-Wien2k/blob/master/utils/ubs_dots.m) script and you should have a graph similar to the one below:
 
  ![](https://github.com/rubel75/fold2Bloch/raw/master/Tutorials/Tutorial_2/Images/Graph.PNG)
