@@ -98,7 +98,7 @@ The following is the Hydrogen Supercell:
 
  The complete 6-atom2D.f2b can be found here: [6-atom2D.f2b](https://github.com/rubel75/fold2Bloch/blob/master/Tutorials/Tutorial_1/6-atom2D.f2b)
 
-10. We can plot the infolded band structure using the MATLAB script [ubs_dots.m](https://github.com/rubel75/fold2Bloch/blob/master/Utils/ubs_dots.m) along the k-path. There are a few variables that should be adjusted to match the case:
+10. We can plot the infolded band structure using the MATLAB script [ubs_dots.m](https://github.com/rubel75/fold2Bloch-Wien2k/blob/master/utils/ubs_dots.m) along the k-path. There are a few variables that should be adjusted to match the case:
  ```matlab
  KPATH = [0 1/2 0; ...
           0 0 0; ...
