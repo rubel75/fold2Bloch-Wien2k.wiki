@@ -51,9 +51,9 @@ The following is the corresponding Supercell:
 
 10. Now that we have all the files we can run **fold2Bloch**:
 
- `~/fold2Bloch/fold2Bloch -c Ga8As7Bi1.vector 2:2:2`
+ `~/fold2Bloch/fold2Bloch -c Ga8As7Bi1.vector "'2 0 0:0 2 0:0 0 2'"`
 
- Here 2:2:2 refers to the supercell, which was constructed by repeating the primitive cell twice along Y-axis and three times along Z-axis. The option `-c` indicates complex calculation (default); for real calculation you do need to specify `-r` option. After running **fold2Bloch**, you should see the following output:
+ Here [2 0 0:0 2 0:0 0 2] refers to the supercell transformation matrix, which was constructed by repeating the primitive cell twice along 1st, 2nd, and 3rd lattice vectors. The option `-c` indicates complex calculation (default); for real calculation you do need to specify `-r` option. After running **fold2Bloch**, you should see the following output:
 
  >                 ***********************
  >                 ** Fold2Bloch V 1.05 **
